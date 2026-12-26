@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-26T00:00:00Z",
+  "ttlMinutes": 360,
+  "circuitBreaker": {
+    "blockCooldownMinutes": 360,
+    "errorCooldownMinutes": 60,
+    "failureThreshold": 2
+  },
+  "native": {
+    "Hsinchu": "proxy"
+  },
+  "web": {}
+}
